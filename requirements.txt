@@ -1,0 +1,18 @@
+# OpenCorteX Whale Momentum Strategy Dependencies
+
+# Core dependencies (should match main framework)
+# These are examples - adjust based on your strategy needs
+
+# Data analysis
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Optional: Technical indicators
+# ta-lib>=0.4.0
+# pandas-ta>=0.3.0
+
+# Optional: Machine learning
+# scikit-learn>=1.3.0
+
+# Optional: Statistical analysis
+# scipy>=1.11.0
